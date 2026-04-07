@@ -1,5 +1,6 @@
 public class Calculadora {
 
+    // alteração feita antes dos merges
     /**
      * Executa uma operação matemática básica.
      * @param operacao
